@@ -1,0 +1,11 @@
+a=10
+b=20
+c=30
+d=40
+d=20
+print(a)
+print(b)
+print(c)
+print(d)
+print(id(a))
+print(id(b))

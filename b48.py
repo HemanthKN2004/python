@@ -1,0 +1,6 @@
+t=(1,2,3,("chinni","munni",("chinna","munna"),"dingi"),4,5)
+print(t)
+print(len(t))
+print(t[2])
+print(t[3][1])
+print(t[3][2][1])

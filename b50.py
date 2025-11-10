@@ -1,0 +1,9 @@
+s=frozenset([1,2,3])
+print(s)
+s.add(4)
+print(s)
+s.discard(2)
+print(s)
+#
+s1={1,2,3,{4,5},7,8}
+print(s1)
